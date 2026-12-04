@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="theme-color" content="#527D65">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <title>Daily Planner</title>
+</head>
+<body>
+    <div class="top-header">
+        <p>Daily Planner</p>
+        <button class="setting">
+            <i data-lucide="settings"></i>
+        </button>
+    </div>
+    <div class="greeting">
+        <h1>Good Morning</h1>
+    </div>
+    <p>Daily check</p>
+    <div class="content">
+        <div class="task-count">
+            <div class="Total-task">
+                <h1 id="Total-task">2</h1>
+                <p>Total tasks</p>
+            </div>
+            <div class="task-completed">
+                <h1 id="Completed-task"><span id="completed-task-count">0</span></h1>
+                <p>Completed tasks</p>
+            </div>
+        </div>
+        <div class="today-task">
+            <p>Today's Tasks</p>
+        </div>
+        <div class="task-card">
+            <div class="task-heading">
+                <h2>Mathematics</h2>
+                <label class="task-checkbox">
+                    <input type="checkbox">
+                    <span class="checkmark"></span>
+                </label>
+            </div> 
+            <p>Do 20 math problems</p>
+            <p>In Progress</p>
+            <p>duration: 1 hour</p>
+        </div>
+        <div class="task-card">
+            <div class="task-heading">
+                <h2>English</h2>
+                <label class="task-checkbox">
+                    <input type="checkbox">
+                    <span class="checkmark"></span>
+                </label>
+            </div>
+            <p>Read 20 pages of the assigned novel</p>
+            <p>In Progress</p>
+            <p>duration: 1 hour</p>
+        </div>
+        <div class="add-tab">
+            <button class="add-task">
+                <i data-lucide="plus"></i>
+            </button>
+        </div>
+    </div>    
+    <script src="js/app.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

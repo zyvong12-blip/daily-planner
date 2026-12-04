@@ -83,7 +83,7 @@ body{
     margin-bottom: 10px;
     background-color: rgb(216, 225, 228);
     padding: 20px;
-    min-height: 100px;
+    min-height: 150px;
     height: auto;
     margin-bottom: 10px;
 }
@@ -152,4 +152,19 @@ body{
 
 .add-task:hover{
     background-color: #c2d0d5;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    min-height: 100vh;
+    padding: 20px;
 }

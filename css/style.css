@@ -171,6 +171,30 @@ body {
     background-color: #c2d0d5;
 }
 
+.blur-background {
+    position: fixed;
+    inset: 0;
+    backdrop-filter: blur(5px);
+    background: rgba(0, 0, 0, 0.15);
+    z-index: 10;
+}
+
+.add-taskForm {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 85%;
+    max-width: 400px;
+    padding: 25px;
+
+    background: #F5F7F2;
+    border-radius: 20px;
+
+    z-index: 11;
+}
+
 * {
     box-sizing: border-box;
 }

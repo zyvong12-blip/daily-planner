@@ -29,6 +29,11 @@ body {
     font-weight: bold;
 }
 
+.top-header h1{
+    margin-top: 1px;
+    margin-bottom: 1px;
+}
+
 .setting{ 
     width: 35px;
     height: 35px;
@@ -152,7 +157,7 @@ body {
     display: flex;
     gap: 10px;
 }
-.add-task{ 
+.add-task-button{ 
     width: 35px;
     height: 35px;
     border: none;
@@ -167,7 +172,7 @@ body {
     transition: 0.2s;
 }
 
-.add-task:hover{
+.add-task-button:hover{
     background-color: #c2d0d5;
 }
 
@@ -179,7 +184,9 @@ body {
     z-index: 10;
 }
 
-.add-taskForm {
+
+
+.addtaskForm {
     position: fixed;
     top: 50%;
     left: 50%;
@@ -193,6 +200,10 @@ body {
     border-radius: 20px;
 
     z-index: 11;
+}
+
+.hidden {
+    display: none;
 }
 
 * {

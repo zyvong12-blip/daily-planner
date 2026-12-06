@@ -58,27 +58,36 @@
             <p>duration: 1 hour</p>
         </div>
         <div class="add-tab">
-            <button class="add-task">
+            <button class="add-task-button" id="add-task-button">
                 <i data-lucide="plus"></i>
             </button>
         </div>
-        <div class="blur-background">
-            <div class="add-taskForm">
-                <h1>Add Task</h1>
-                <label for="task-Name">Task Name:</label>
-                <input type="text" id="task-Name">
-                <br>
-                <lable for="task-Description">Task Description(optional):</lable>
-                <input type="text" id="task-Description" placeholder="below 50 words">
-                <br>
+        <div class="blur-background hidden" id="blur-background">
+            <div class="addtaskForm hidden" id="addtaskForm">
+                <div class="top-header">
+                    <h1>Add Task</h1>
+                    <button class="add-task-close" id="add-task-close">
+                        <i data-lucide="x"></i>
+                    </button>
+                </div>
+                <div class="form-input">
+                    <label for="task-Name">Task Name:</label>
+                    <input type="text" id="task-Name">
+                    <br>
+                    <label for="task-Description">Task Description(optional):</label>
+                    <input type="text" id="task-Description" placeholder="below 50 words">
+                    <br>
+                </div>
                 <label for="category">Category:</label>
                 <br>
-                <select id="category">
-                    <option value="school">school</option>
-                    <option value="hobby">hobby</option>
-                    <option value="personal">personal</option>
-                </select>
-                <br>
+                <div class="category-buttons">
+                    <nav>
+                        <button class="category-school" id="category-school">School</button>
+                        <button class="category-hobby" id="category-hobby">hobby</button>
+                        <button class="category-personal" id="category-personal">personal</button>
+                    </nav>
+                </div>
+                <label for="duration">Duration:</label>
                 <input type="number" id="duration" placeholder="duration in minutes">
                 <br>
                 <button class="submit-button" >Add Task</button>

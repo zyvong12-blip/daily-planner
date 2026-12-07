@@ -17,8 +17,8 @@
     </div>
     <div class="greeting">
         <h1>Good Morning</h1>
+        <p>Daily check</p>
     </div>
-    <p>Daily check</p>
     <div class="content">
         <div class="task-count">
             <div class="Total-task">
@@ -65,32 +65,46 @@
         <div class="blur-background hidden" id="blur-background">
             <div class="addtaskForm hidden" id="addtaskForm">
                 <div class="top-header">
-                    <h1>Add Task</h1>
+                    <h2>Add Task</h2>
                     <button class="add-task-close" id="add-task-close">
                         <i data-lucide="x"></i>
-                    </button>
+                    </button>    
                 </div>
                 <div class="form-input">
-                    <label for="task-Name">Task Name:</label>
+                    <label for="task-Name">Task Name</label>
+                    <br>
                     <input type="text" id="task-Name">
                     <br>
-                    <label for="task-Description">Task Description(optional):</label>
-                    <input type="text" id="task-Description" placeholder="below 50 words">
+                    <label for="task-Description">Description(optional)</label>
+                    <br>
+                    <textarea id="task-Description"></textarea>
                     <br>
                 </div>
-                <label for="category">Category:</label>
+                <label for="category">Category</label>
                 <br>
-                <div class="category-buttons">
-                    <nav>
-                        <button class="category-school" id="category-school">School</button>
-                        <button class="category-hobby" id="category-hobby">hobby</button>
-                        <button class="category-personal" id="category-personal">personal</button>
-                    </nav>
+                <div class="category-button">
+                    <input type="radio" id="category-homework" name="category" value="homework" class="category-radio">
+                    <label for="category-homework" class="category-btn">homework</label>
+
+                    <input type="radio" id="category-hobby" name="category" value="hobby" class="category-radio">
+                    <label for="category-hobby" class="category-btn">hobby</label>
+
+                    <input type="radio" id="category-personal" name="category" value="personal" class="category-radio">
+                    <label for="category-personal" class="category-btn">personal</label>
+
+                    <input type="radio" id="category-event" name="category" value="event" class="category-radio">
+                    <label for="category-event" class="category-btn">event</label>
                 </div>
-                <label for="duration">Duration:</label>
-                <input type="number" id="duration" placeholder="duration in minutes">
-                <br>
-                <button class="submit-button" >Add Task</button>
+                <div class="form-input">
+                    <br>
+                    <label for="duration">Duration(minutes)</label>
+                    <br>
+                    <input type="number" id="duration">
+                    <br>
+                    <div class="submit-button">
+                        <button>Add Task</button>
+                    </div>      
+                </div>
             </div>
         </div>
 

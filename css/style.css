@@ -198,33 +198,6 @@ body {
     color:white;
 }
 
-.blur-background {
-    position: fixed;
-    inset: 0;
-    background: rgba(41, 75, 58, 0.18);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
-    z-index: 10;
-}
-
-
-
-.addtaskForm {
-    position: fixed;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-
-    width: 85%;
-    max-width: 400px;
-    padding: 25px;
-
-    background: #e8f0ea;
-    border-radius: 20px;
-
-    z-index: 11;
-}
-
 .hidden {
     display: none;
 }

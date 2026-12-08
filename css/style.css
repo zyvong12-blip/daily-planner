@@ -285,24 +285,21 @@ textarea:focus {
     width:100%;
 }
 
-.category-btn {
+.category-button button{
     flex:1;
     background-color: #d4e0d8;
     color: #111;
+    border:none;
     padding: 8px;
     border-radius: 10px;
     cursor: pointer;
     user-select: none;
-    transition: all 0.5s;
+    transition: all 0.2s;
 }
 
-.category-radio {
-    display: none;
-}
-
-.category-radio:checked + .category-btn {
-    background-color: #5b7856;
-    color: white;
+.category-button button:hover{
+    background-color:#426A53;
+    color:white;
 }
 
 

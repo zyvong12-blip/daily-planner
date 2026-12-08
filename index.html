@@ -9,106 +9,100 @@
     <title>Daily Planner</title>
 </head>
 <body>
-    <div class="top-header">
-        <p>Daily Planner</p>
-        <button class="setting">
-            <i data-lucide="settings"></i>
-        </button>
-    </div>
-    <div class="greeting">
-        <h1>Good Morning</h1>
-        <p>Daily check</p>
-    </div>
-    <div class="content">
-        <div class="task-count">
-            <div class="Total-task">
-                <h1 id="Total-task">2</h1>
-                <p>Total tasks</p>
-            </div>
-            <div class="task-completed">
-                <h1 id="Completed-task"><span id="completed-task-count">0</span></h1>
-                <p>Completed tasks</p>
-            </div>
-        </div>
-        <div class="today-task">
-            <p>Today's Tasks</p>
-        </div>
-        <div class="task-card">
-            <div class="task-heading">
-                <h2>Mathematics</h2>
-                <label class="task-checkbox">
-                    <input type="checkbox">
-                    <span class="checkmark"></span>
-                </label>
-            </div> 
-            <p>Do 20 math problems</p>
-            <p>In Progress</p>
-            <p>duration: 1 hour</p>
-        </div>
-        <div class="task-card">
-            <div class="task-heading">
-                <h2>English</h2>
-                <label class="task-checkbox">
-                    <input type="checkbox">
-                    <span class="checkmark"></span>
-                </label>
-            </div>
-            <p>Read 20 pages of the assigned novel</p>
-            <p>In Progress</p>
-            <p>duration: 1 hour</p>
-        </div>
-        <div class="add-tab">
-            <button class="add-task-button" id="add-task-button">
-                <i data-lucide="plus"></i>
+    <div class="homepage hidden" id="homepage">
+        <div class="top-header">
+            <p>Daily Planner</p>
+            <button class="setting">
+                <i data-lucide="settings"></i>
             </button>
         </div>
-        <div class="blur-background hidden" id="blur-background">
-            <div class="addtaskForm hidden" id="addtaskForm">
-                <div class="top-header">
-                    <h2>Add Task</h2>
-                    <button class="add-task-close" id="add-task-close">
-                        <i data-lucide="x"></i>
-                    </button>    
+        <div class="greeting">
+            <h1>Good Morning</h1>
+            <p>Daily check</p>
+        </div>
+        <div class="content">
+            <div class="task-count">
+                <div class="Total-task">
+                    <h1 id="Total-task">2</h1>
+                    <p>Total tasks</p>
                 </div>
-                <div class="form-input">
-                    <label for="task-Name">Task Name</label>
-                    <br>
-                    <input type="text" id="task-Name">
-                    <br>
-                    <label for="task-Description">Description(optional)</label>
-                    <br>
-                    <textarea id="task-Description"></textarea>
-                    <br>
-                </div>
-                <label for="category">Category</label>
-                <br>
-                <div class="category-button">
-                    <input type="radio" id="category-homework" name="category" value="homework" class="category-radio">
-                    <label for="category-homework" class="category-btn">homework</label>
-
-                    <input type="radio" id="category-hobby" name="category" value="hobby" class="category-radio">
-                    <label for="category-hobby" class="category-btn">hobby</label>
-
-                    <input type="radio" id="category-personal" name="category" value="personal" class="category-radio">
-                    <label for="category-personal" class="category-btn">personal</label>
-
-                    <input type="radio" id="category-event" name="category" value="event" class="category-radio">
-                    <label for="category-event" class="category-btn">event</label>
-                </div>
-                <div class="form-input">
-                    <br>
-                    <label for="duration">Duration(minutes)</label>
-                    <br>
-                    <input type="number" id="duration">
-                    <br>
-                    <div class="submit-button">
-                        <button>Add Task</button>
-                    </div>      
+                <div class="task-completed">
+                    <h1 id="Completed-task"><span id="completed-task-count">0</span></h1>
+                    <p>Completed tasks</p>
                 </div>
             </div>
+            <div class="today-task">
+                <p>Today's Tasks</p>
+            </div>
+            <div class="task-card">
+                <div class="task-heading">
+                    <h2>Mathematics</h2>
+                    <label class="task-checkbox">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                    </label>
+                </div> 
+                <p>Do 20 math problems</p>
+                <p>In Progress</p>
+                <p>duration: 1 hour</p>
+            </div>
+            <div class="task-card">
+                <div class="task-heading">
+                    <h2>English</h2>
+                    <label class="task-checkbox">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                    </label>
+                </div>
+                <p>Read 20 pages of the assigned novel</p>
+                <p>In Progress</p>
+                <p>duration: 1 hour</p>
+            </div>
+            <div class="add-tab">
+                <button class="add-task-button" id="add-task-button">
+                    <i data-lucide="plus"></i>
+                </button>
+            </div>
         </div>
-
     </div>    
+    <div class="addtaskForm hidden" id="addtaskForm">
+        <div class="top-header">
+            <h2>Add Task</h2>
+            <button class="add-task-close" id="add-task-close">
+                <i data-lucide="x"></i>
+            </button>    
+        </div>
+        <div class="form-input">
+            <label for="task-Name">Task Name</label>
+            <br>
+            <input type="text" id="task-Name">
+            <br>
+            <label for="task-Description">Description(optional)</label>
+            <br>
+            <textarea id="task-Description"></textarea>
+            <br>
+        </div>
+        <label for="category">Category</label>
+        <br>
+        <div class="category-button">
+            <nav>
+                <button class="category-homework">homework</button>
+                <button class="category-personal">personal</button>
+                <button class="category-hobby">hobby</button>
+                <button class="category-event">event</button>
+            </nav>
+        </div>
+        <div class="form-input">
+            <br>
+            <label for="duration">Duration(minutes)</label>
+            <br>
+            <input type="number" id="duration">
+            <br>
+            <div class="submit-button">
+                <button>Add Task</button>
+            </div>      
+        </div>
+    </div>
     <script src="js/app.js"></script>
     <script>
         lucide.createIcons();
